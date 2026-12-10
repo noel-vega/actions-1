@@ -4,6 +4,8 @@ jobs:
     first_job:
         runs-on: ubuntu-latest
         steps:
+        - name: Welcome Message
+          run: echo this is your first job
         - name: List files
           run: ls
         - name: Read README.md
